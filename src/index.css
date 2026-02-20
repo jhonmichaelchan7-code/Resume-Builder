@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lato:wght@400;700&family=Roboto:wght@400;500&display=swap');
+/* eslint-disable */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* eslint-enable */
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+@media print {
+  @page :first {
+    margin: 0.1in 0.25in 0.5in 0.25in;
+  }
+  @page {
+    margin: 0.1in 0.25in 0.5in 0.25in;
+  }
+  section {
+    page-break-inside: auto;
+  }
+  body, p, div {
+    font-size: 12pt !important;
+    line-height: 1.2 !important;
+  }
+  h1 {
+    font-size: 16pt !important;
+  }
+  h2 {
+    font-size: 14pt !important;
+  }
+}
